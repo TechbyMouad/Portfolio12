@@ -1,0 +1,44 @@
+.footer {
+    position: relative;
+    width: 100%;
+    background-color: #ff6600;
+    color: white;
+    font-family: 'Arial', sans-serif;
+    padding: 20px 40px;
+  }
+  
+  .f-content {
+    display: flex;
+    justify-content: space-between;  /* gauche / droite */
+    align-items: center;
+    max-width: 1000px;
+    margin: auto;
+    flex-wrap: wrap;
+  }
+  
+  .f-left p {
+    margin: 0;
+    font-size: 0.9rem;
+  }
+  
+  .f-right {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+  }
+  
+  .f-right span a {
+    color: white;
+    text-decoration: underline;
+  }
+  
+  .f-icons a {
+    margin-left: 10px;
+    transition: transform 0.3s;
+  }
+  
+  .f-icons a:hover {
+    transform: scale(1.2);
+  }
+  
